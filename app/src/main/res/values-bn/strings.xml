@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tagline">স্মার্ট অর্থ। উন্নত জীবন।</string>
+
+    <!-- General -->
+    <string name="income">আয়</string>
+    <string name="expense">ব্যয়</string>
+    <string name="all">সব</string>
+    <string name="save">সংরক্ষণ</string>
+    <string name="cancel">বাতিল</string>
+    <string name="delete">মুছুন</string>
+    <string name="ok">ঠিক আছে</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="loading">লোড হচ্ছে…</string>
+    <string name="cd_back">পিছনে</string>
+    <string name="cd_add">লেনদেন যোগ করুন</string>
+    <string name="cd_clear">মুছুন</string>
+    <string name="error_load">তথ্য লোড করা যায়নি: %1$s</string>
+    <string name="error_save">পরিবর্তন সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।</string>
+
+    <!-- Auth -->
+    <string name="auth_sign_in">সাইন ইন</string>
+    <string name="auth_create_account">অ্যাকাউন্ট তৈরি করুন</string>
+    <string name="auth_email">ইমেইল</string>
+    <string name="auth_password">পাসওয়ার্ড</string>
+    <string name="auth_forgot">পাসওয়ার্ড ভুলে গেছেন?</string>
+    <string name="auth_no_account">নতুন? অ্যাকাউন্ট তৈরি করুন</string>
+    <string name="auth_have_account">আগে থেকেই অ্যাকাউন্ট আছে? সাইন ইন করুন</string>
+    <string name="auth_reset_sent">পাসওয়ার্ড রিসেট ইমেইল পাঠানো হয়েছে। ইনবক্স দেখুন।</string>
+    <string name="auth_err_email">সঠিক ইমেইল ঠিকানা দিন</string>
+    <string name="auth_err_password_short">পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে</string>
+    <string name="auth_err_credentials">ইমেইল বা পাসওয়ার্ড ভুল</string>
+    <string name="auth_err_exists">এই ইমেইলে ইতিমধ্যে একটি অ্যাকাউন্ট আছে</string>
+    <string name="auth_err_weak">পাসওয়ার্ডটি খুব দুর্বল</string>
+    <string name="auth_err_network">ইন্টারনেট সংযোগ নেই। আবার চেষ্টা করুন।</string>
+    <string name="auth_err_generic">কিছু একটা ভুল হয়েছে। আবার চেষ্টা করুন।</string>
+    <string name="cd_show_password">পাসওয়ার্ড দেখান</string>
+    <string name="cd_hide_password">পাসওয়ার্ড লুকান</string>
+    <string name="config_missing_title">ফায়ারবেস কনফিগার করা হয়নি</string>
+    <string name="config_missing_body">আপনার নিজের google-services.json ফাইলটি app/ ফোল্ডারে যোগ করে অ্যাপটি আবার বিল্ড করুন। সঠিক ধাপগুলো README-তে দেখুন।</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_history">ইতিহাস</string>
+    <string name="nav_budget">বাজেট</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Dashboard -->
+    <string name="dash_balance">মোট ব্যালেন্স</string>
+    <string name="dash_budget">মাসিক বাজেট</string>
+    <string name="dash_this_month">এই মাস</string>
+    <string name="dash_budget_spent">%2$s এর মধ্যে %1$s খরচ হয়েছে</string>
+    <string name="dash_no_budget">এই মাসের জন্য বাজেট সেট করা হয়নি</string>
+    <string name="dash_set_budget">বাজেট সেট করুন</string>
+    <string name="dash_top_categories">সর্বোচ্চ খরচের খাত</string>
+    <string name="dash_recent">সাম্প্রতিক লেনদেন</string>
+    <string name="dash_see_all">সব দেখুন</string>
+    <string name="dash_no_tx">এখনও কোনো লেনদেন নেই। প্রথমটি যোগ করতে + চাপুন।</string>
+
+    <!-- History -->
+    <string name="history_title">লেনদেনের ইতিহাস</string>
+    <string name="search_hint">নোট বা খাত খুঁজুন</string>
+    <string name="history_empty">আপনার ফিল্টারের সাথে কোনো লেনদেন মেলেনি</string>
+    <string name="clear_filters">ফিল্টার মুছুন</string>
+
+    <!-- Add / edit -->
+    <string name="add_transaction">লেনদেন যোগ করুন</string>
+    <string name="edit_transaction">লেনদেন সম্পাদনা</string>
+    <string name="field_amount">পরিমাণ</string>
+    <string name="field_note">নোট (ঐচ্ছিক)</string>
+    <string name="field_category">খাত</string>
+    <string name="field_date">তারিখ</string>
+    <string name="delete_title">লেনদেন মুছবেন?</string>
+    <string name="delete_body">এটি আর ফিরিয়ে আনা যাবে না।</string>
+    <string name="err_amount">শূন্যের চেয়ে বড় একটি পরিমাণ দিন</string>
+    <string name="tx_not_found">লেনদেনটি পাওয়া যায়নি</string>
+
+    <!-- Budget -->
+    <string name="budget_title">মাসিক বাজেট</string>
+    <string name="budget_total">মোট বাজেট</string>
+    <string name="budget_spent">%2$s এর মধ্যে %1$s খরচ</string>
+    <string name="budget_remaining">%1$s অবশিষ্ট</string>
+    <string name="budget_over">বাজেটের চেয়ে %1$s বেশি খরচ</string>
+    <string name="budget_none">মোট বাজেট সেট করা হয়নি</string>
+    <string name="budget_set_total">মোট বাজেট সেট করুন</string>
+    <string name="budget_edit_total">মোট বাজেট পরিবর্তন করুন</string>
+    <string name="budget_category_limits">খাত অনুযায়ী সীমা</string>
+    <string name="budget_no_limit">সীমা নেই · খরচ %1$s</string>
+    <string name="budget_limit_of">%2$s এর মধ্যে %1$s</string>
+    <string name="budget_limit_for">%1$s এর সীমা</string>
+    <string name="budget_leave_empty">মুছে ফেলতে খালি রাখুন</string>
+
+    <!-- Settings -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_account">অ্যাকাউন্ট</string>
+    <string name="settings_language">ভাষা</string>
+    <string name="settings_currency">মুদ্রা</string>
+    <string name="settings_currency_value">বাংলাদেশি টাকা (৳ BDT)</string>
+    <string name="settings_sign_out">সাইন আউট</string>
+    <string name="settings_sync_note">আপনার তথ্য নিরাপদে আপনার নিজের অ্যাকাউন্টে সিঙ্ক হয় এবং অফলাইনেও কাজ করে।</string>
+
+    <!-- Categories -->
+    <string name="cat_food">খাদ্য ও রেস্তোরাঁ</string>
+    <string name="cat_transport">যাতায়াত</string>
+    <string name="cat_shopping">কেনাকাটা</string>
+    <string name="cat_bills">বিল ও ইউটিলিটি</string>
+    <string name="cat_health">স্বাস্থ্য</string>
+    <string name="cat_education">শিক্ষা</string>
+    <string name="cat_entertainment">বিনোদন</string>
+    <string name="cat_rent">ভাড়া</string>
+    <string name="cat_other_expense">অন্যান্য</string>
+    <string name="cat_salary">বেতন</string>
+    <string name="cat_business">ব্যবসা</string>
+    <string name="cat_gift">উপহার</string>
+    <string name="cat_savings">সঞ্চয় ও সুদ</string>
+    <string name="cat_other_income">অন্যান্য আয়</string>
+</resources>

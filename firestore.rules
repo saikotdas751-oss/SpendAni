@@ -1,0 +1,43 @@
+rules_version = '2';
+
+// SpendAni security rules.
+// Every document lives under /users/{uid}/... and is readable/writable ONLY by that signed-in user.
+// Everything else is denied by default (there is no public read or write anywhere).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function validTransaction(d) {
+      return d.keys().hasOnly(['type', 'amount', 'categoryId', 'note', 'date', 'updatedAt'])
+        && d.keys().hasAll(['type', 'amount', 'categoryId', 'date'])
+        && d.type in ['income', 'expense']
+        && d.amount is number && d.amount > 0 && d.amount < 100000000000
+        && d.categoryId is string && d.categoryId.size() > 0 && d.categoryId.size() <= 40
+        && (!('note' in d) || (d.note is string && d.note.size() <= 500))
+        && d.date is number;
+    }
+
+    function validBudget(d) {
+      return d.keys().hasOnly(['total', 'categoryLimits', 'updatedAt'])
+        && d.total is number && d.total >= 0
+        && d.categoryLimits is map;
+    }
+
+    match /users/{userId}/transactions/{transactionId} {
+      allow read: if isOwner(userId);
+      allow create, update: if isOwner(userId) && validTransaction(request.resource.data);
+      allow delete: if isOwner(userId);
+    }
+
+    match /users/{userId}/budgets/{monthId} {
+      allow read: if isOwner(userId);
+      allow create, update: if isOwner(userId)
+        && monthId.matches('^[0-9]{4}-[0-9]{2}$')
+        && validBudget(request.resource.data);
+      allow delete: if isOwner(userId);
+    }
+  }
+}
