@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "888139527882",
+    "project_id": "spend-ani-apk",
+    "storage_bucket": "spend-ani-apk.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888139527882:android:b7dfa972cd095dc4fb6633",
+        "android_client_info": {
+          "package_name": "com.sid.spendani"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPDKZfev-oSB4yCNT6cEuec4DqQjcQPRE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
