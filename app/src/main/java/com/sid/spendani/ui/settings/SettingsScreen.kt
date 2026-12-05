@@ -89,9 +89,9 @@ fun SettingsScreen(email: String?, onSignOut: () -> Unit, modifier: Modifier = M
             shape = RoundedCornerShape(16.dp),
             modifier = Modifier.fillMaxWidth().height(52.dp),
         ) {
-            Icon(Icons.AutoMirrored.Filled.Logout, contentDescription = null, tint = NeonColors.Pink, modifier = Modifier.size(20.dp))
+            Icon(Icons.AutoMirrored.Filled.Logout, contentDescription = null, tint = NeonColors.Expense, modifier = Modifier.size(20.dp))
             Spacer(Modifier.width(8.dp))
-            Text(stringResource(R.string.settings_sign_out), color = NeonColors.Pink)
+            Text(stringResource(R.string.settings_sign_out), color = NeonColors.Expense)
         }
         Text(
             stringResource(R.string.app_name) + " · " + stringResource(R.string.tagline),

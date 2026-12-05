@@ -43,9 +43,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.sid.spendani.R
+import com.sid.spendani.ui.components.AppLogo
 import com.sid.spendani.ui.components.NeonBackground
 import com.sid.spendani.ui.components.NeonCard
-import com.sid.spendani.ui.components.neonTitleStyle
 import com.sid.spendani.ui.settings.LanguageSwitcher
 import com.sid.spendani.ui.theme.NeonColors
 
@@ -70,10 +70,8 @@ fun AuthScreen(viewModel: AuthViewModel) {
                 LanguageSwitcher()
             }
             Spacer(Modifier.height(24.dp))
-            Text(
-                stringResource(R.string.app_name),
-                style = neonTitleStyle(MaterialTheme.typography.displayMedium),
-            )
+            AppLogo(size = 200.dp)
+            Spacer(Modifier.height(12.dp))
             Text(
                 stringResource(R.string.tagline),
                 style = MaterialTheme.typography.bodyLarge,
@@ -121,10 +119,10 @@ fun AuthScreen(viewModel: AuthViewModel) {
                     )
 
                     ui.errorRes?.let {
-                        Text(stringResource(it), color = NeonColors.Pink, style = MaterialTheme.typography.bodyMedium)
+                        Text(stringResource(it), color = NeonColors.Expense, style = MaterialTheme.typography.bodyMedium)
                     }
                     ui.infoRes?.let {
-                        Text(stringResource(it), color = NeonColors.Green, style = MaterialTheme.typography.bodyMedium)
+                        Text(stringResource(it), color = NeonColors.Income, style = MaterialTheme.typography.bodyMedium)
                     }
 
                     Button(
@@ -153,7 +151,7 @@ fun AuthScreen(viewModel: AuthViewModel) {
             TextButton(onClick = { createAccount = !createAccount; viewModel.clearMessages() }) {
                 Text(
                     stringResource(if (createAccount) R.string.auth_have_account else R.string.auth_no_account),
-                    color = NeonColors.Purple,
+                    color = NeonColors.RedSoft,
                 )
             }
         }
@@ -169,7 +167,7 @@ fun ConfigMissingScreen() {
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Spacer(Modifier.height(80.dp))
-            Text(stringResource(R.string.app_name), style = neonTitleStyle(MaterialTheme.typography.displayMedium))
+            AppLogo(size = 160.dp)
             Spacer(Modifier.height(32.dp))
             NeonCard(Modifier.fillMaxWidth()) {
                 Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {

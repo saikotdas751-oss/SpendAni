@@ -153,9 +153,9 @@ private fun MainScaffold(factory: AppViewModelFactory, email: String?, onSignOut
                                 icon = { Icon(tab.icon, contentDescription = null) },
                                 label = { Text(stringResource(tab.labelRes)) },
                                 colors = NavigationBarItemDefaults.colors(
-                                    selectedIconColor = NeonColors.Green,
-                                    selectedTextColor = NeonColors.Green,
-                                    indicatorColor = Color(0xFF2E1B4D),
+                                    selectedIconColor = NeonColors.Red,
+                                    selectedTextColor = NeonColors.RedSoft,
+                                    indicatorColor = Color(0xFF3A0A14),
                                     unselectedIconColor = NeonColors.TextMuted,
                                     unselectedTextColor = NeonColors.TextMuted,
                                 ),
@@ -168,8 +168,8 @@ private fun MainScaffold(factory: AppViewModelFactory, email: String?, onSignOut
                 if (showFab) {
                     FloatingActionButton(
                         onClick = { navController.navigate(Routes.transaction()) },
-                        containerColor = NeonColors.Green,
-                        contentColor = Color(0xFF00210F),
+                        containerColor = NeonColors.Red,
+                        contentColor = Color.White,
                     ) { Icon(Icons.Filled.Add, contentDescription = stringResource(R.string.cd_add)) }
                 }
             },

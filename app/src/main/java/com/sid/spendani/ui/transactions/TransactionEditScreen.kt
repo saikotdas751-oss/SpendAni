@@ -128,7 +128,7 @@ private fun TransactionForm(
             )
             if (existing != null) {
                 IconButton(onClick = { showDelete = true }) {
-                    Icon(Icons.Filled.Delete, contentDescription = stringResource(R.string.delete), tint = NeonColors.Pink)
+                    Icon(Icons.Filled.Delete, contentDescription = stringResource(R.string.delete), tint = NeonColors.Expense)
                 }
             }
         }
@@ -249,7 +249,7 @@ private fun TransactionForm(
                     showDelete = false
                     onDelete(existing.id)
                     onBack()
-                }) { Text(stringResource(R.string.delete), color = NeonColors.Pink) }
+                }) { Text(stringResource(R.string.delete), color = NeonColors.Expense) }
             },
             dismissButton = { TextButton(onClick = { showDelete = false }) { Text(stringResource(R.string.cancel)) } },
         )

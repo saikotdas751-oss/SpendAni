@@ -1,7 +1,8 @@
 # SpendAni — Smart Money. Better Life.
 
-A native Android expense tracker built with Kotlin, Jetpack Compose and Material 3, in a Neon Dark theme
-(neon green + purple). English and Bengali (বাংলা) interface, default currency BDT (৳).
+**Version 1.0.1** — new logo and launcher icon, Sora (English) and Hind Siliguri (Bengali) fonts, Neon Red + Black theme.
+
+A native Android expense tracker built with Kotlin, Jetpack Compose and Material 3, in a Neon Red + Black theme. English and Bengali (বাংলা) interface, default currency BDT (৳).
 
 | | |
 |---|---|
@@ -88,9 +89,7 @@ The debug APK is signed with the default debug key. For a Play Store release you
 
 ## Known limitations
 
-- The project was written and structurally checked in an environment without access to Google's Maven repository,
-  so **`./gradlew assembleDebug` has not been run on it yet**. Please run the first build (locally or via GitHub Actions)
-  and report any compile error you see.
+- Debug builds succeed on GitHub Actions. Release signing is not configured.
 - No automated tests are included yet.
 - The budget screen manages the current calendar month only.
 - Passwords are handled entirely by Firebase Authentication; there is no email verification step.

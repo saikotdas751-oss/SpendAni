@@ -88,13 +88,13 @@ fun BudgetScreen(
                                 if (spent > total) {
                                     Text(
                                         stringResource(R.string.budget_over, formatMoney(spent - total, locale)),
-                                        color = NeonColors.Pink,
+                                        color = NeonColors.Expense,
                                         fontWeight = FontWeight.SemiBold,
                                     )
                                 } else {
                                     Text(
                                         stringResource(R.string.budget_remaining, formatMoney(total - spent, locale)),
-                                        color = NeonColors.Green,
+                                        color = NeonColors.Income,
                                         fontWeight = FontWeight.SemiBold,
                                     )
                                 }
@@ -143,7 +143,7 @@ fun BudgetScreen(
                                             Text(
                                                 stringResource(R.string.budget_limit_of, formatMoney(spent, locale), formatMoney(limit, locale)),
                                                 style = MaterialTheme.typography.bodySmall,
-                                                color = if (spent >= limit) NeonColors.Pink else MaterialTheme.colorScheme.onSurfaceVariant,
+                                                color = if (spent >= limit) NeonColors.Expense else MaterialTheme.colorScheme.onSurfaceVariant,
                                             )
                                         } else {
                                             Text(

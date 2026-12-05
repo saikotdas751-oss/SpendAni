@@ -37,6 +37,7 @@ import androidx.compose.ui.unit.dp
 import com.sid.spendani.R
 import com.sid.spendani.data.Categories
 import com.sid.spendani.ui.budget.BudgetUiState
+import com.sid.spendani.ui.components.AppLogo
 import com.sid.spendani.ui.components.BudgetBar
 import com.sid.spendani.ui.components.CategoryBubble
 import com.sid.spendani.ui.components.EmptyState
@@ -79,13 +80,17 @@ fun DashboardScreen(
                 verticalArrangement = Arrangement.spacedBy(16.dp),
             ) {
                 item {
-                    Column {
-                        Text(stringResource(R.string.app_name), style = neonTitleStyle(MaterialTheme.typography.headlineMedium))
-                        Text(
-                            stringResource(R.string.tagline),
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        AppLogo(size = 52.dp)
+                        Spacer(Modifier.width(12.dp))
+                        Column {
+                            Text(stringResource(R.string.app_name), style = neonTitleStyle(MaterialTheme.typography.headlineMedium))
+                            Text(
+                                stringResource(R.string.tagline),
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
                     }
                 }
 
@@ -95,7 +100,7 @@ fun DashboardScreen(
                         Modifier
                             .fillMaxWidth()
                             .clip(shape)
-                            .background(Brush.linearGradient(listOf(Color(0xFF0F4D2F), Color(0xFF3B1D74))))
+                            .background(Brush.linearGradient(listOf(Color(0xFF8A0F25), Color(0xFF14030A))))
                             .border(1.dp, NeonBorder, shape)
                             .padding(24.dp)
                     ) {
@@ -105,7 +110,7 @@ fun DashboardScreen(
                                 formatMoney(summary.balance, locale),
                                 style = MaterialTheme.typography.displaySmall,
                                 fontWeight = FontWeight.Bold,
-                                color = if (summary.balance >= 0) NeonColors.Green else NeonColors.Pink,
+                                color = if (summary.balance >= 0) NeonColors.Income else NeonColors.Expense,
                             )
                             Text(formatMonth(month, locale), style = MaterialTheme.typography.bodySmall, color = NeonColors.TextPrimary.copy(alpha = 0.6f))
                         }
@@ -114,8 +119,8 @@ fun DashboardScreen(
 
                 item {
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        StatTile(stringResource(R.string.income), formatMoney(summary.monthIncome, locale), NeonColors.Green, Icons.Filled.ArrowDownward, Modifier.weight(1f))
-                        StatTile(stringResource(R.string.expense), formatMoney(summary.monthExpense, locale), NeonColors.Pink, Icons.Filled.ArrowUpward, Modifier.weight(1f))
+                        StatTile(stringResource(R.string.income), formatMoney(summary.monthIncome, locale), NeonColors.Income, Icons.Filled.ArrowDownward, Modifier.weight(1f))
+                        StatTile(stringResource(R.string.expense), formatMoney(summary.monthExpense, locale), NeonColors.Expense, Icons.Filled.ArrowUpward, Modifier.weight(1f))
                     }
                 }
 
@@ -137,7 +142,7 @@ fun DashboardScreen(
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 )
-                                Text(stringResource(R.string.dash_set_budget), color = NeonColors.Purple, fontWeight = FontWeight.SemiBold)
+                                Text(stringResource(R.string.dash_set_budget), color = NeonColors.RedSoft, fontWeight = FontWeight.SemiBold)
                             }
                         }
                     }

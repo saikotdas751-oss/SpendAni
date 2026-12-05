@@ -1,6 +1,7 @@
 package com.sid.spendani.ui.components
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -44,6 +45,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.input.KeyboardType
@@ -62,12 +64,22 @@ import java.util.Locale
 
 val NeonBorder: Brush
     get() = Brush.linearGradient(
-        listOf(NeonColors.Green.copy(alpha = 0.35f), NeonColors.Purple.copy(alpha = 0.35f))
+        listOf(NeonColors.Red.copy(alpha = 0.55f), NeonColors.RedDeep.copy(alpha = 0.35f))
     )
 
 @Composable
 fun neonTitleStyle(base: TextStyle): TextStyle =
-    base.copy(brush = Brush.horizontalGradient(listOf(NeonColors.Green, NeonColors.Purple)), fontWeight = FontWeight.Bold)
+    base.copy(brush = Brush.horizontalGradient(listOf(NeonColors.Red, NeonColors.RedSoft)), fontWeight = FontWeight.Bold)
+
+/** The SpendAni logo (res/drawable-nodpi/logo_spendani.png) with rounded corners. */
+@Composable
+fun AppLogo(size: Dp, modifier: Modifier = Modifier) {
+    Image(
+        painter = painterResource(R.drawable.logo_spendani),
+        contentDescription = stringResource(R.string.app_name),
+        modifier = modifier.size(size).clip(RoundedCornerShape(size * 0.22f)),
+    )
+}
 
 @Composable
 fun NeonBackground(modifier: Modifier = Modifier, content: @Composable BoxScope.() -> Unit) {
@@ -143,7 +155,7 @@ fun TransactionRow(tx: Transaction, locale: Locale, onClick: () -> Unit) {
             (if (isIncome) "+" else "−") + formatMoney(tx.amount, locale),
             style = MaterialTheme.typography.titleMedium,
             fontWeight = FontWeight.SemiBold,
-            color = if (isIncome) NeonColors.Green else NeonColors.Pink,
+            color = if (isIncome) NeonColors.Income else NeonColors.Expense,
         )
     }
 }
@@ -160,9 +172,9 @@ fun SectionTitle(text: String, modifier: Modifier = Modifier, action: (@Composab
 fun BudgetBar(spent: Double, limit: Double, modifier: Modifier = Modifier) {
     val fraction = if (limit > 0) (spent / limit).toFloat().coerceIn(0f, 1f) else 0f
     val color = when {
-        limit > 0 && spent >= limit -> NeonColors.Pink
+        limit > 0 && spent >= limit -> NeonColors.Expense
         fraction >= 0.75f -> NeonColors.Amber
-        else -> NeonColors.Green
+        else -> NeonColors.Income
     }
     LinearProgressIndicator(
         progress = { fraction },
@@ -178,7 +190,7 @@ fun BudgetBar(spent: Double, limit: Double, modifier: Modifier = Modifier) {
 @Composable
 fun LoadingState(modifier: Modifier = Modifier) {
     Box(modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-        CircularProgressIndicator(color = NeonColors.Green)
+        CircularProgressIndicator(color = NeonColors.Red)
     }
 }
 
@@ -186,7 +198,7 @@ fun LoadingState(modifier: Modifier = Modifier) {
 fun ErrorState(message: String, onRetry: () -> Unit, modifier: Modifier = Modifier) {
     Box(modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
         Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(16.dp)) {
-            Text(message, color = NeonColors.Pink, textAlign = TextAlign.Center)
+            Text(message, color = NeonColors.Expense, textAlign = TextAlign.Center)
             Button(onClick = onRetry) { Text(stringResource(R.string.retry)) }
         }
     }
