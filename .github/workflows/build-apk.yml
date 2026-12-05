@@ -65,9 +65,11 @@ jobs:
         run: |
           VERSION=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)
           TAG="v${VERSION}"
+          # SpendAni.apk has a fixed name so the website can link to releases/latest/download/SpendAni.apk
+          cp app/build/outputs/apk/debug/app-debug.apk SpendAni.apk
           cp app/build/outputs/apk/debug/app-debug.apk "SpendAni-${TAG}.apk"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" "SpendAni-${TAG}.apk" --clobber
+            gh release upload "$TAG" SpendAni.apk "SpendAni-${TAG}.apk" --clobber
           else
-            gh release create "$TAG" "SpendAni-${TAG}.apk" --target "$GITHUB_SHA" --title "SpendAni ${TAG}" --notes "Debug build of SpendAni ${TAG}."
+            gh release create "$TAG" SpendAni.apk "SpendAni-${TAG}.apk" --target "$GITHUB_SHA" --title "SpendAni ${TAG}" --notes "Debug build of SpendAni ${TAG}."
           fi

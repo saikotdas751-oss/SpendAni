@@ -93,3 +93,10 @@ The debug APK is signed with the default debug key. For a Play Store release you
 - No automated tests are included yet.
 - The budget screen manages the current calendar month only.
 - Passwords are handled entirely by Firebase Authentication; there is no email verification step.
+
+## Website (GitHub Pages)
+
+The download website lives in `docs/` (plain HTML, CSS and JS, English + Bengali). Publish it with
+**Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`, folder `/docs` → Save**
+(the repository must be public). The download button links to `releases/latest/download/SpendAni.apk`,
+which the GitHub Actions workflow refreshes on every push to `main`.

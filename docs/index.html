@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpendAni — Smart Money. Better Life.</title>
+  <meta name="description" content="SpendAni is a free Android expense tracker with budgets, English and Bengali support, offline use and secure cloud sync. Download the APK.">
+  <meta name="theme-color" content="#02040a">
+  <meta property="og:title" content="SpendAni — Smart Money. Better Life.">
+  <meta property="og:description" content="Track expenses, set budgets and grow your savings. Download the Android app.">
+  <meta property="og:image" content="assets/og.png">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="SpendAni">
+      <img src="assets/logo.png" alt="" width="40" height="40">
+      <span>SpendAni</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#features" data-i18n="nav_features">Features</a>
+      <a href="#install" data-i18n="nav_install">How to install</a>
+      <a href="#faq" data-i18n="nav_faq">FAQ</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="bn" aria-pressed="false">বাং</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow" data-i18n="eyebrow">Free Android app</p>
+        <h1><span class="grad" data-i18n="hero_title">Smart Money.</span><br><span data-i18n="hero_title2">Better Life.</span></h1>
+        <p class="lead" data-i18n="hero_lead">Track every taka you earn and spend, stay inside your monthly budget, and see where your money goes — in English or বাংলা.</p>
+        <div class="cta">
+          <a id="download" class="btn primary" href="https://github.com/saikotdas751-oss/SpendAni/releases/latest/download/SpendAni.apk" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1ZM5 19a1 1 0 1 0 0 2h14a1 1 0 1 0 0-2H5Z"/></svg>
+            <span data-i18n="download">Download APK</span>
+          </a>
+          <a class="btn ghost" href="#install" data-i18n="how">How to install</a>
+        </div>
+        <p class="meta" id="meta" data-i18n="meta_default">Android 7.0 or newer · Free</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="phone">
+          <div class="phone-top"></div>
+          <div class="mock-balance">
+            <small data-i18n="m_balance">Total balance</small>
+            <strong>৳ 48,250</strong>
+          </div>
+          <div class="mock-row">
+            <div class="mock-tile in"><small data-i18n="m_income">Income</small><b>৳ 62,000</b></div>
+            <div class="mock-tile out"><small data-i18n="m_expense">Expense</small><b>৳ 13,750</b></div>
+          </div>
+          <div class="mock-bar"><i></i></div>
+          <small class="mock-cap" data-i18n="m_budget">Monthly budget · 46% used</small>
+          <div class="mock-list">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2 data-i18n="f_title">Everything you need to manage money</h2>
+      <div class="grid">
+        <article class="card"><div class="ico">📊</div><h3 data-i18n="f1_t">Clear dashboard</h3><p data-i18n="f1_d">Balance, income and expenses at a glance, with your top spending categories.</p></article>
+        <article class="card"><div class="ico">🧾</div><h3 data-i18n="f2_t">Income &amp; expenses</h3><p data-i18n="f2_d">Add, edit and delete transactions with categories, dates and notes.</p></article>
+        <article class="card"><div class="ico">🎯</div><h3 data-i18n="f3_t">Monthly budgets</h3><p data-i18n="f3_d">Set a total budget and category limits, and watch your progress bars.</p></article>
+        <article class="card"><div class="ico">🔎</div><h3 data-i18n="f4_t">Search &amp; filter</h3><p data-i18n="f4_d">Find any transaction by note or category, or filter by income and expense.</p></article>
+        <article class="card"><div class="ico">🌐</div><h3 data-i18n="f5_t">English &amp; বাংলা</h3><p data-i18n="f5_d">Switch language any time. Amounts show in BDT (৳) with Bengali digits.</p></article>
+        <article class="card"><div class="ico">☁️</div><h3 data-i18n="f6_t">Offline + cloud sync</h3><p data-i18n="f6_d">Works without internet and syncs to your own private account when online.</p></article>
+      </div>
+    </section>
+
+    <section id="install" class="section">
+      <h2 data-i18n="i_title">Install in 4 steps</h2>
+      <ol class="steps">
+        <li><span>1</span><div><h3 data-i18n="i1_t">Download</h3><p data-i18n="i1_d">Tap “Download APK” on this page using your Android phone.</p></div></li>
+        <li><span>2</span><div><h3 data-i18n="i2_t">Open the file</h3><p data-i18n="i2_d">When the download finishes, tap the file SpendAni.apk (or find it in Downloads).</p></div></li>
+        <li><span>3</span><div><h3 data-i18n="i3_t">Allow installation</h3><p data-i18n="i3_d">If asked, allow your browser or Files app to install apps from this source, then tap Install.</p></div></li>
+        <li><span>4</span><div><h3 data-i18n="i4_t">Create your account</h3><p data-i18n="i4_d">Open SpendAni, sign up with your email and password, and add your first transaction.</p></div></li>
+      </ol>
+    </section>
+
+    <section id="faq" class="section">
+      <h2 data-i18n="q_title">Questions</h2>
+      <div class="faq">
+        <details><summary data-i18n="q1">Why does Android warn me before installing?</summary><p data-i18n="a1">SpendAni is installed directly from this website instead of the Play Store, so Android shows a standard warning for apps from outside the store. This is a test (debug) build.</p></details>
+        <details><summary data-i18n="q2">Is my data private?</summary><p data-i18n="a2">Your transactions are stored under your own account and the database rules only allow you to read and write your own data.</p></details>
+        <details><summary data-i18n="q3">Does it work offline?</summary><p data-i18n="a3">Yes. You can add and view transactions without internet; changes sync automatically when you are back online.</p></details>
+        <details><summary data-i18n="q4">Is it free?</summary><p data-i18n="a4">Yes, SpendAni is free to download and use.</p></details>
+        <details><summary data-i18n="q5">Which Android versions are supported?</summary><p data-i18n="a5">Android 7.0 (API 24) and newer.</p></details>
+      </div>
+    </section>
+
+    <section class="section final">
+      <img src="assets/logo.png" alt="SpendAni logo" width="120" height="120">
+      <h2 data-i18n="end_title">Track. Save. Grow.</h2>
+      <a class="btn primary" id="download2" href="https://github.com/saikotdas751-oss/SpendAni/releases/latest/download/SpendAni.apk" rel="noopener"><span data-i18n="download">Download APK</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> SpendAni · <span data-i18n="tagline">Smart Money. Better Life.</span></span>
+    <a href="https://github.com/saikotdas751-oss/SpendAni/releases" rel="noopener" data-i18n="all_versions">All versions</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
